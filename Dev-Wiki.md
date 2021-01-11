@@ -19,3 +19,10 @@ Everything's hosted on an Ubuntu 18 AWS instance that Jasper (a former tutor) se
 > ```
 >
 > And then adding their SSH pubic key to the new user's `~/.ssh/authorized_keys` file. Make sure to remove > users/change logins as necessary to keep it locked down.
+
+## Code changes and stuff (Come up with a title)
+### Important Directories
+- Quote Jasper's README stuff here
+
+### Other sections
+- Maybe do a section for each page of the website? and a section for general info?
